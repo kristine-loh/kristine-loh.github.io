@@ -59,7 +59,7 @@ Hobbies: Watching Formula 1, any form of affordable traveling, and listening to 
 <br>
 <br>
 
-<img src="https://kristine-loh.github.io/images/Swarthmorelogo.jpg" align="left" width="125" style="margin-right: 10px;margin-bottom:20px; margin-top:20px" alt="Swarthmore College Logo" title="Swat Logo"> 
+<img src="https://kristine-loh.github.io/images/Imani.jpg" align="left" width="125" style="margin-right: 10px;margin-bottom:20px; margin-top:20px" alt="Headshot of Imani Githure, smiling, wearing a coat" title="Imani Headshot"> 
 
 **Imani Githure '29 (he/him)** <br>
 Imani works on the sustainable synthesis and processing of red-emitting carbon dots. <br>
