@@ -17,7 +17,7 @@ _Fall 2026_
 
 <img src="https://kristine-loh.github.io/images/AgPV_Title.png" align="left" width="45%" style="margin-right: 5px;" alt="A title slide with a picture of colored panels over basil in the center. The title text is Design of Spectral Shifting Growth Chambers using Luminescent Solar Concentrators." title="AgPV Title 2026" HSPACE="15" VSPACE="10"> 
 
-<img src="https://kristine-loh.github.io/images/AgPV_Award.png" align="right" width="30%" style="margin-right: 5px;" alt="An award certificate to Kristine Loh for Best Paper in the category of Innovations in Technologies, Design, and Monitoring." title="AgPV Award 2026" HSPACE="15" VSPACE="10"> 
+<img src="https://kristine-loh.github.io/images/AgPV_Award.png" align="right" width="45%" style="margin-right: 5px;" alt="An award certificate to Kristine Loh for Best Paper in the category of Innovations in Technologies, Design, and Monitoring." title="AgPV Award 2026" HSPACE="15" VSPACE="10"> 
 
 * Arina, Ian, Imani, Mackenzie, Mia, and Osmar presented at the Sigma Xi Poster Session! Ian and Arina presented summer research done at UW and Penn, respectively, while Imani, Mackenzie, Mia and Osmar presented Loh Lab work. 
 * Welcome to Directed Reading students Vanessa and Gigi! Vanessa is working on LSC films with carbon dots and Gigi is working on a literature review of agrivoltaic policy.
