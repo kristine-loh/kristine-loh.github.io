@@ -8,7 +8,9 @@ author_profile: true
 ### Group News 
 _Fall 2026_
 * Congratulations to Arina for presenting their poster at the Materials Research Society Fall Meeting in Boston!
+
 <img src="https://kristine-loh.github.io/images/ArinaMRS_2026.jpg" align="center" width="85%" style="margin-right: 10px;" alt="Arina standing in front of their poster" title="Arina Fall MRS 2026" HSPACE="15" VSPACE="10"> 
+
 * Arina, Imani, and Osmar presented posters at the Tri-Co Materials Science Cooperative Fall Poster Session. Thank you to Professors Kathryn Riley and Clyde Daly for hosting us at Haverford! 
 * Thanks to Arina and Ian for serving as panelists on the Summer Research Info Session student panel!
 * The Loh Lab has received its first presentation award! We presented our preliminary results on growing basil under agrivoltaic LSCs and received the Best Presentation Award in the Innovations in Design, Technologies, and Monitoring session. Huge thanks to our collaborators at Temple, as well as the many staff and students who supported this project! 
