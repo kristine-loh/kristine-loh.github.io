@@ -10,10 +10,12 @@ _Fall 2026_
 * Thanks to Arina and Ian for serving as panelists on the Summer Research Info Session student panel!
 * The Loh Lab has received its first presentation award! 
 * Arina, Ian, Imani, Mackenzie, Mia, and Osmar presented at the Sigma Xi Poster Session! Ian and Arina presented summer research done at UW and Penn, respectively, while Imani, Mackenzie, Mia and Osmar presented Loh Lab work. 
-* Welcome to Directed Reading students Vanessa and Gigi! Vanessa is working on LSC films with carbon dots and Gigi is working on a literature review of agrivoltaic policy. 
+* Welcome to Directed Reading students Vanessa and Gigi! Vanessa is working on LSC films with carbon dots and Gigi is working on a literature review of agrivoltaic policy.
+
 _Summer 2026_
 * Imani / Mia and Isaiah / Mackenzie presented at the Engineering Department summer research lunches. 
-* Welcome to summer researchers Imani '29, Isaiah '28, Mackenzie '29, Mia '29, and Osmar '28! Imani, Mia, and Osmar are working on the agrivoltaic LSC project and Isaiah and Mackenzie are working on the carbon dot project. 
+* Welcome to summer researchers Imani '29, Isaiah '28, Mackenzie '29, Mia '29, and Osmar '28! Imani, Mia, and Osmar are working on the agrivoltaic LSC project and Isaiah and Mackenzie are working on the carbon dot project.
+
 _Spring 2026_
 * Ian and Arina join the group as the first Loh Lab members! Ian '27 is working on designing agrivoltaic LSC boxes and Arina '27 is working on producing carbon dots from coffee grounds. 
 
