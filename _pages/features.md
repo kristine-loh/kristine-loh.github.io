@@ -9,7 +9,7 @@ author_profile: true
 _Fall 2026_
 * Congratulations to Arina for presenting their poster at the Materials Research Society Fall Meeting in Boston!
 
-<img src="https://kristine-loh.github.io/images/Arina_MRS2026.jpg" align="center" width="85%" style="margin-right: 10px;" alt="Arina standing in front of their poster" title="Arina Fall MRS 2026" HSPACE="15" VSPACE="10"> 
+<img src="https://kristine-loh.github.io/images/Arina_MRS2026.jpg" align="center" width="50%" style="margin-right: 10px;" alt="Arina standing in front of their poster" title="Arina Fall MRS 2026" HSPACE="15" VSPACE="10"> 
 
 * Arina, Imani, and Osmar presented posters at the Tri-Co Materials Science Cooperative Fall Poster Session. Thank you to Professors Kathryn Riley and Clyde Daly for hosting us at Haverford! 
 * Thanks to Arina and Ian for serving as panelists on the Summer Research Info Session student panel!
