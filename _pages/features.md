@@ -17,13 +17,13 @@ _Summer 2026_
 * Welcome to summer researchers Imani '29, Isaiah '28, Mackenzie '29, Mia '29, and Osmar '28! Imani, Mia, and Osmar are working on the agrivoltaic LSC project and Isaiah and Mackenzie are working on the carbon dot project.
 
 _Spring 2026_
+* Kristine is quoted in an article about Swarthmore's new [XRD](https://www.swarthmore.edu/news-events/innovation-upgraded-x-ray-tool-to-enhance-research-experience-physics-chemistry-and) being used in ENGR 082!
 * Ian and Arina join the group as the first Loh Lab members! Ian '27 is working on designing agrivoltaic LSC boxes and Arina '27 is working on producing carbon dots from coffee grounds. 
 
 Many of my [leadership experiences](https://kristine-loh.github.io/leadership/) contributed to the features shown here. 
 
 ### Awards and Features
 * [SWE Celebrates LGBTQ+ STEM Professionals](https://alltogether.swe.org/2026/06/swe-celebrates-lgbtq-stem-professionals-this-pride-month/)
-* [XRD](https://www.swarthmore.edu/news-events/innovation-upgraded-x-ray-tool-to-enhance-research-experience-physics-chemistry-and) in ENGR 082 at Swarthmore
 * 500 Queer Scientists [Profile](https://500queerscientists.com/kristine-loh/)
 * President's Student Leadership and Service Award [2024 Recipients](https://docs.google.com/document/d/1KfikoeNHYcZUYjCgZZquTE1V2jQwm939vzvnEEa9fpg/edit)
 * CSE Inventing Tomorrow [Magazine](https://cse.umn.edu/college/sustainable-materials)
