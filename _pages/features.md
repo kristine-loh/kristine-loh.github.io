@@ -5,7 +5,7 @@ permalink: /features/
 author_profile: true
 
 ---
-## Group News 
+### Group News 
 _Fall 2026_
 * Thanks to Arina and Ian for serving as panelists on the Summer Research Info Session student panel!
 * The Loh Lab has received its first presentation award! 
