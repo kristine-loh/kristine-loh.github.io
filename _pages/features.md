@@ -14,17 +14,6 @@ _Fall 2026_
 * Arina, Imani, and Osmar presented posters at the Tri-Co Materials Science Cooperative Fall Poster Session. Thank you to Professors Kathryn Riley and Clyde Daly for hosting us at Haverford! 
 * Thanks to Arina and Ian for serving as panelists on the Summer Research Info Session student panel!
 * The Loh Lab has received its first presentation award! We presented our preliminary results on growing basil under agrivoltaic LSCs and received the Best Presentation Award in the Innovations in Technologies, Design, and Monitoring session. Huge thanks to our collaborators at Temple, as well as the many staff and students who supported this project!
-
-<div>
-  
-<img src="https://kristine-loh.github.io/images/AgPV_Title.png" align="left" height = 270 alt="A title slide with a picture of colored panels over basil in the center. The title text is Design of Spectral Shifting Growth Chambers using Luminescent Solar Concentrators." title="AgPV Title 2026" /> 
-
-<img src="https://kristine-loh.github.io/images/AgPV_Award.png" align="right" height = 270 alt="An award certificate to Kristine Loh for Best Paper in the category of Innovations in Technologies, Design, and Monitoring." title="AgPV Award 2026" /> 
-
-</div>
-<p>
-  
-</p>
 * Arina, Ian, Imani, Mackenzie, Mia, and Osmar presented at the Sigma Xi Poster Session! Ian and Arina presented summer research done at UW and Penn, respectively, while Imani, Mackenzie, Mia and Osmar presented Loh Lab work. 
 * Welcome to Directed Reading students Vanessa and Gigi! Vanessa is working on LSC films with carbon dots and Gigi is working on a literature review of agrivoltaic policy.
 
