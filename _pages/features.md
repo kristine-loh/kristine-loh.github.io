@@ -22,7 +22,9 @@ _Fall 2026_
 <img src="https://kristine-loh.github.io/images/AgPV_Award.png" align="right" height = 270 alt="An award certificate to Kristine Loh for Best Paper in the category of Innovations in Technologies, Design, and Monitoring." title="AgPV Award 2026" /> 
 
 </div>
-
+<p>
+  
+</p>
 * Arina, Ian, Imani, Mackenzie, Mia, and Osmar presented at the Sigma Xi Poster Session! Ian and Arina presented summer research done at UW and Penn, respectively, while Imani, Mackenzie, Mia and Osmar presented Loh Lab work. 
 * Welcome to Directed Reading students Vanessa and Gigi! Vanessa is working on LSC films with carbon dots and Gigi is working on a literature review of agrivoltaic policy.
 
